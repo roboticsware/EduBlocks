@@ -2,10 +2,15 @@
     "version": "2.3.2",
     "compilerOptions": {
         "module": "commonjs",
-        "target": "es6",
-        "strict": true,
+        "target": "ES2018",
+        "lib": ["ES2018", "DOM"],
+        "strict": false,
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
         "noUnusedLocals": true,
         "sourceMap": false,
-        "outDir": "build"
+        "outDir": "build",
+        "skipLibCheck": true,
+        "moduleResolution": "node",
     }
 }

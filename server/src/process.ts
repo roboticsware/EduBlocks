@@ -14,7 +14,7 @@ function initProcess(cmd: string, args: any[]) {
     name: 'xterm-color',
     cols,
     rows,
-    cwd: process.env.HOME,
+    cwd: process.cwd(),
     env: process.env,
   };
 

@@ -12,7 +12,7 @@ interface EduBlocksClient {
 }
 
 const homeDirPath = process.env[(process.platform === 'win32') ? 'USERPROFILE' : 'HOME'];
-const eduBlocksWorkingPath = path.join(homeDirPath, '.edublocks');
+const eduBlocksWorkingPath = path.join(homeDirPath!, '.edublocks');
 
 if (!fs.existsSync(eduBlocksWorkingPath)) {
   fs.mkdirSync(eduBlocksWorkingPath);
