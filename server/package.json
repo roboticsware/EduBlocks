@@ -7,7 +7,9 @@
         "build": "tsc",
         "watch": "tsc && node build/index.js",
         "lint": "tslint src/**/*.ts",
-        "start": "node build/index.js"
+        "start": "node build/index.js",
+        "rebuild": "cd node_modules/node-pty && node-gyp rebuild && cd ../..",
+        "clean-rebuild": "rm -rf build && npm run rebuild && yarn install"
     },
     "author": "",
     "license": "ISC",

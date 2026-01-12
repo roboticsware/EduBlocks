@@ -65,15 +65,17 @@ Developer mode allows you to run EduBlocks on your PC and watch for live code ch
 
 Open two terminal windows/tabs.
 
-In the first terminal, run the UI watcher:
-
-    cd ui
-    yarn
-    yarn run watch
-
-In the second terminal, run the server:
+In the first terminal, run the server:
 
     cd server
+    yarn
+    yarn add -g node-gyp
+    yarn run rebuild
+    yarn run watch
+
+In the second terminal, run the UI watcher:
+
+    cd ui
     yarn
     yarn run watch
 
